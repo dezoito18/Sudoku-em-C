@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1782202192 source:c:\users\matheus nenenzinho\desktop\estudos\curso c\sudoku\main.c
+	<stdio.h>
+	<stdlib.h>
+
